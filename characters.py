@@ -63,3 +63,23 @@ conan.equip_weapon(1)
 
 gandalf = Mage("Gandalf", ["Staff Strike", "Light"], ["Fireball", "Lightning Bolt"])
 gandalf.cast_spell(1)
+
+class Vehicle:
+    def move(self):
+        pass
+
+class Car(Vehicle):
+    def move(self):
+        print("Driving")
+
+class Plane(Vehicle):
+    def move(self):
+        print("Flying")
+
+class Boat(Vehicle):
+    def move(self):
+        print("Sailing")
+
+vehicles = [Car(), Plane(), Boat()]
+for v in vehicles:
+    v.move()
